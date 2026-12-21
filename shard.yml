@@ -1,0 +1,10 @@
+name: ara3593
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Drone & Aerial Photo Print Planner — plans printing aerial frames: megapixels needed, paper area, long-edge pixels and aspect ratio (ARA 3593, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3593:
+    main: src/main.cr
